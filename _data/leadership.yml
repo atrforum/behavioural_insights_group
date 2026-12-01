@@ -19,12 +19,11 @@
   email: durbakundu.ce@gmail.com
   url: https://www.linkedin.com/in/durba-kundu-404655146/
 
-- name: Justine Smith
-  pic: JustineSmith
-  image_ext: png
+- name: Louise Baker
+  pic: LouiseBaker
   committee_role: Research Coordinator
-  position: WA Department of Transport and Major Infrastructure
-  url: https://www.linkedin.com/in/justine-smith-b65466a0/
+  position:
+  url: https://www.linkedin.com/in/louise-baker-nz/
 
 - name: Yuting Zhang
   pic: YutingZhang
