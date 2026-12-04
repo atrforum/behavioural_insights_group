@@ -1,16 +1,21 @@
 upcoming:
-  - name: 47th ATRF Conference
-    location: Sydney
-    date: 24-26 Nov 2026
-    url: https://atrf2026.org/
-
-  - name: ATRF-BI Monthly Meeting (December)
+  - name: ATRF-BI Monthly Meeting (February)
     location: Online (Teams)
-    date: 3 December 2026
+    date: 3 February 2027
     url: "#"
 
 
 past:
+  - name: ATRF-BI 2026 in Review
+    url: "#"
+    description: "Kate Mackay's video looks back on the ATRF Behavioural Insights Committee's work in 2026. It was shown at the group meeting on 3 December 2026."
+    video: https://youtu.be/kVAK1K4e4b4
+
+  - name: Introduction to Behavioural Insights Workshop
+    url: "#"
+    description: "Workshop slides presented at the 47th Australasian Transport Research Forum annual conference in Sydney on 24 November 2026."
+    slides: "/assets/presentations/ATRF_Intro to Behavioural Insights Workshop.pdf"
+
   - name: ATRF-BI Monthly Meeting (November)
     url: "#"
     description: "Recording of the regular monthly group meeting of the ATRF Behavioural Insights Committee, held on 4 November 2026."
